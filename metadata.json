@@ -1,0 +1,5 @@
+{
+  "name": "Bubble Pop Game",
+  "description": "A fun and interactive game where users click to pop bubbles floating up the screen to score points before the timer runs out. Features dynamic bubble generation, scoring, and a clean, responsive interface.",
+  "requestFramePermissions": []
+}
